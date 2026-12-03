@@ -32,6 +32,10 @@ Panels are rounded with no outline. Sea Green and Marigold are too bright for sm
 - Borders on one edge of a panel, and thin lines across the top of the page
 - Heavy use of gradient fills
 
+## Languages
+- Anything that needs to be displayed, e.g. Reports/Dashboards need to be bilingual English and French
+- Visuals/Displays need to contain a toggle EN/FR button to switch languages 
+
 ## Tone
 
 Plain business English in US spelling. Short labels, no jargon and no exclamation marks. Money is in US dollars, such as $1,250.00.
